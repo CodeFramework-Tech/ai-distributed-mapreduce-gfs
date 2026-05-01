@@ -1,0 +1,7 @@
+{
+  "workers": [
+    {"id": "Worker_1", "ip": "192.168.64.3", "port": 5001},
+    {"id": "Worker_2", "ip": "192.168.64.4", "port": 5001}
+  ],
+  "chunk_size_seconds": 30
+}
