@@ -3,3 +3,6 @@
 .config/
 snap/
 *.mp4
+.cache/
+.local/
+.config/
