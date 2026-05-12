@@ -29,3 +29,5 @@ nano /home/master/worker_node.py
 sudo fuser -k 5001/tcp 5002/tcp
 python3 master_node.py
 python3 worker_node.py 5002
+python3 master_node.py 
+nano

@@ -1,4 +1,4 @@
 [default-routes]
-alsa_card.pci-0000_00_03.0:input:analog-input-linein={"mute":true, "channelVolumes":[0.000000, 0.000000], "latencyOffsetNsec":0, "channelMap":["FL", "FR"]}
-alsa_card.pci-0000_00_03.0:output:analog-output-lineout={"mute":true, "channelVolumes":[0.000000, 0.000000], "latencyOffsetNsec":0, "channelMap":["FL", "FR"]}
+alsa_card.pci-0000_00_03.0:input:analog-input-linein={"channelMap":["FL", "FR"], "latencyOffsetNsec":0, "mute":true, "channelVolumes":[0.000000, 0.000000]}
+alsa_card.pci-0000_00_03.0:output:analog-output-lineout={"channelMap":["FL", "FR"], "latencyOffsetNsec":0, "mute":true, "channelVolumes":[0.000000, 0.000000]}
 alsa_card.pci-0000_00_03.0:profile:output:analog-stereo+input:analog-stereo=["analog-output-lineout", "analog-input-linein"]
